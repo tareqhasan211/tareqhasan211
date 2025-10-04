@@ -14,3 +14,21 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+# 👋 Hi, I’m Tareq Hasan
+
+💻 **Software Engineer** | Building scalable and efficient web solutions  
+
+### 🚀 Tech Stack
+C · C++ · Python · JavaScript · Node.js · NestJS · Express.js · React.js · Next.js · Docker · AWS EC2  
+
+### 🌱 About Me
+I’m passionate about solving real-world problems through clean code and thoughtful design.  
+Always exploring, learning, and improving — one project at a time.  
+
+### 📊 GitHub Stats
+![Tareq's GitHub stats](https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=radical)
+
+### 🌐 Connect
+[LinkedIn](https://linkedin.com/in/your-link) | [Portfolio](https://your-portfolio-link.com)
+
